@@ -1,87 +1,91 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Hey%2C%20I'm%20Tarun Rawat%20👋&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Building%20with%20AI&descAlignY=58&descSize=22&descColor=a78bfa&animation=fadeIn" width="100%"/>
+# Hi there, I'm Tarun 👋
 
-<br/>
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tarun-rawat-82ba23272)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rwttarun9@gmail.com)
+### Building with AI · Turning real-world problems into working products
 
+---
 
-<br/>
-
-> *Turning real-world problems into working products — one commit at a time.*
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="480" alt="coding gif"/>
 
 </div>
 
 ---
 
-## 🚀 What I Have Built
+## 🚀 About Me
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/tarunrwt/plantai">🌿 plantai</a></h3>
-      <p>AI-powered plant disease detection SaaS. Identifies crop diseases from leaf images and surfaces actionable insights for farmers.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js"/>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/tarunrwt/buildtrack">🏗️ buildtrack</a></h3>
-      <p>Construction progress management system with role-based access, satellite mapping, and an AI assistant for on-site decision support.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Groq%20AI-FF6B35?style=flat-square&logo=ai&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white"/>
-      </p>
-    </td>
-  </tr>
-</table>
+I build AI-powered applications that solve real industry problems. From agricultural intelligence to construction management — I ship products end-to-end, from database design to deployed frontend.
+
+- 🌿 Currently building **plantai** — an AI SaaS for crop disease detection
+- 🏗️ Shipped **buildtrack** — a construction progress management system with AI assistant
+- 🤖 Working at the intersection of AI APIs, full-stack web, and real user problems
+- 📍 Based in Uttarakhand, India
 
 ---
 
-## 🛠️ Stack I Work With
+## 🛠️ Tech Stack
+
+**Frontend:**
+
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+
+**Backend & AI:**
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
+[![Groq AI](https://img.shields.io/badge/Groq_AI-FF6B35?style=for-the-badge&logo=ai&logoColor=white)](https://groq.com/)
+
+**DevOps & Tools:**
+
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)](https://github.com/features/actions/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+
+---
+
+## ⚡ What I Do
+
+- Build AI-integrated products from idea to deployed application
+- Design database schemas, auth systems, and role-based access flows
+- Connect AI APIs (Groq, OpenAI) into full-stack web applications
+- Ship fast — minimum viable products first, then iterate
+
+---
+
+## 📦 What I Have Built
+
+| Project | Description | Stack |
+|---|---|---|
+| [🌿 plantai](https://github.com/tarunrwt/plantai) | AI SaaS for plant disease detection from leaf images | Next.js · FastAPI · Supabase · TypeScript |
+| [🏗️ buildtrack](https://github.com/tarunrwt/buildtrack) | Construction progress management with AI assistant & satellite maps | React · Supabase · Groq AI · Leaflet |
+
+---
+
+## 📊 Most Used Languages
 
 <div align="center">
 
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,vite,tailwind&theme=dark"/>
-
-**Backend & AI**
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,supabase,postgresql&theme=dark"/>
-
-**DevOps & Tools**
-
-<img src="https://skillicons.dev/icons?i=vercel,github,git,vscode&theme=dark"/>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tarunrwt&layout=compact&theme=tokyonight&hide_border=true&langs_count=6)
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## 🤝 Let's Connect
 
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=tarunrwt&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github"/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarunrwt&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tarunrwt&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tarun-rawat-82ba23272) &nbsp;
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rwttarun9@gmail.com) &nbsp;
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" width="100%"/>
+⚡ *"Build it. Ship it. Learn from it."*
 
 </div>
